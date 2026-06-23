@@ -1,0 +1,36 @@
+credentials_for_provider:
+  scavio_api_key:
+    help:
+      en_US: Get your Scavio API key from the Scavio dashboard.
+      zh_Hans: 从 Scavio 控制台获取您的 Scavio API key。
+    label:
+      en_US: Scavio API key
+      zh_Hans: Scavio API key
+    placeholder:
+      en_US: Please input your Scavio API key
+      zh_Hans: 请输入你的 Scavio API key
+    required: true
+    type: secret-input
+    url: https://dashboard.scavio.dev
+extra:
+  python:
+    source: provider/scavio.py
+identity:
+  author: scavio
+  description:
+    en_US: Unified real-time search for AI agents across Google, YouTube, Reddit, Amazon,
+      and Walmart, powered by the Scavio API.
+    zh_Hans: 由 Scavio API 提供支持的 AI 代理统一实时搜索，覆盖 Google、YouTube、Reddit、Amazon 和 Walmart。
+  icon: icon.svg
+  label:
+    en_US: Scavio
+    zh_Hans: Scavio
+  name: scavio
+  tags:
+  - search
+tools:
+- tools/scavio_search.yaml
+- tools/scavio_youtube_search.yaml
+- tools/scavio_reddit_search.yaml
+- tools/scavio_amazon_search.yaml
+- tools/scavio_walmart_search.yaml

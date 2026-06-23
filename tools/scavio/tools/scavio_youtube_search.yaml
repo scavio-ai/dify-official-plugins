@@ -1,0 +1,26 @@
+description:
+  human:
+    en_US: Search YouTube videos via the Scavio API.
+    zh_Hans: 通过 Scavio API 搜索 YouTube 视频。
+  llm: Search YouTube for videos via Scavio. Returns matching videos with titles, URLs, and metadata.
+extra:
+  python:
+    source: tools/scavio_youtube_search.py
+identity:
+  author: scavio
+  label:
+    en_US: Scavio YouTube Search
+    zh_Hans: Scavio YouTube 搜索
+  name: scavio_youtube_search
+parameters:
+  - name: query
+    form: llm
+    human_description:
+      en_US: The search query.
+      zh_Hans: 搜索查询。
+    label:
+      en_US: Query
+      zh_Hans: 查询
+    llm_description: The search query.
+    required: true
+    type: string

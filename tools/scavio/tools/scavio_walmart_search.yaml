@@ -1,0 +1,26 @@
+description:
+  human:
+    en_US: Search Walmart products via the Scavio API.
+    zh_Hans: 通过 Scavio API 搜索 Walmart 产品。
+  llm: Search Walmart for products via Scavio. Returns matching products with titles, prices, and URLs.
+extra:
+  python:
+    source: tools/scavio_walmart_search.py
+identity:
+  author: scavio
+  label:
+    en_US: Scavio Walmart Search
+    zh_Hans: Scavio Walmart 搜索
+  name: scavio_walmart_search
+parameters:
+  - name: query
+    form: llm
+    human_description:
+      en_US: The product search query.
+      zh_Hans: 产品搜索查询。
+    label:
+      en_US: Query
+      zh_Hans: 查询
+    llm_description: The product search query.
+    required: true
+    type: string

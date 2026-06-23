@@ -1,0 +1,48 @@
+description:
+  human:
+    en_US: Real-time Google web search via the Scavio API.
+    zh_Hans: 通过 Scavio API 进行实时 Google 网页搜索。
+  llm: Search the web with Google via Scavio. Returns real-time organic results with titles, URLs, and snippets.
+extra:
+  python:
+    source: tools/scavio_search.py
+identity:
+  author: scavio
+  label:
+    en_US: Scavio Web Search
+    zh_Hans: Scavio 网页搜索
+  name: scavio_search
+parameters:
+  - name: query
+    form: llm
+    human_description:
+      en_US: The search query.
+      zh_Hans: 搜索查询。
+    label:
+      en_US: Query
+      zh_Hans: 查询
+    llm_description: The search query.
+    required: true
+    type: string
+  - name: country_code
+    form: llm
+    human_description:
+      en_US: Two-letter country code to localize results (e.g. us).
+      zh_Hans: 用于本地化结果的两位国家代码（例如 us）。
+    label:
+      en_US: Country Code
+      zh_Hans: 国家代码
+    llm_description: Optional two-letter country code to localize results, e.g. "us".
+    required: false
+    type: string
+  - name: language
+    form: llm
+    human_description:
+      en_US: Two-letter language code (e.g. en).
+      zh_Hans: 两位语言代码（例如 en）。
+    label:
+      en_US: Language
+      zh_Hans: 语言
+    llm_description: Optional two-letter language code, e.g. "en".
+    required: false
+    type: string

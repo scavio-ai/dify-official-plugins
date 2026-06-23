@@ -1,0 +1,37 @@
+description:
+  human:
+    en_US: Search Amazon products via the Scavio API.
+    zh_Hans: 通过 Scavio API 搜索 Amazon 产品。
+  llm: Search Amazon for products via Scavio. Returns matching products with titles, prices, and URLs.
+extra:
+  python:
+    source: tools/scavio_amazon_search.py
+identity:
+  author: scavio
+  label:
+    en_US: Scavio Amazon Search
+    zh_Hans: Scavio Amazon 搜索
+  name: scavio_amazon_search
+parameters:
+  - name: query
+    form: llm
+    human_description:
+      en_US: The product search query.
+      zh_Hans: 产品搜索查询。
+    label:
+      en_US: Query
+      zh_Hans: 查询
+    llm_description: The product search query.
+    required: true
+    type: string
+  - name: domain
+    form: llm
+    human_description:
+      en_US: Amazon domain (e.g. amazon.com).
+      zh_Hans: Amazon 域名（例如 amazon.com）。
+    label:
+      en_US: Domain
+      zh_Hans: 域名
+    llm_description: Optional Amazon domain, e.g. "amazon.com".
+    required: false
+    type: string
